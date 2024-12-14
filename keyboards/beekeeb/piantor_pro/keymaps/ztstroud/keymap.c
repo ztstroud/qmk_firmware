@@ -42,7 +42,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [_RIGHT] = LAYOUT_split_3x6_3(
         XXXXXXX,    KC_F1,   KC_F2,        KC_LBRC,      KC_RBRC,      _______,        /**/ KC_HOME,      KC_PGDN,      KC_PGUP,      KC_END,       KC_INS,  XXXXXXX,
         _______,    KC_F3,   KC_F4,        KC_LPRN,      KC_RPRN,      _______,        /**/ KC_LEFT,      KC_DOWN,      KC_UP,        KC_RGHT,      KC_DEL,  XXXXXXX,
-        TO_TEXT,    KC_F5,   KC_F6,        KC_LCBR,      KC_RCBR,      _______,        /**/ XXXXXXX,      XXXXXXX,      XXXXXXX,      XXXXXXX,      XXXXXXX, XXXXXXX,
+        TO_TEXT,    KC_F5,   KC_F6,        KC_LCBR,      KC_RCBR,      _______,        /**/ XXXXXXX,      XXXXXXX,      KC_LABK,      KC_RABK,      XXXXXXX, XXXXXXX,
                                            XXXXXXX,      _______,      LSFT_T(KC_SPC), /**/ DDDDDDD,      VVVVVVV,      DDDDDDD
     ),
     [_BOTH] = LAYOUT_split_3x6_3(
