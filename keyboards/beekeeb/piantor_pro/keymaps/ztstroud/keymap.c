@@ -37,7 +37,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         _______,    KC_AT,   KC_HASH,      KC_PIPE,      KC_AMPR,      KC_EXLM,        /**/ KC_LABK,      KC_7,         KC_8,         KC_9,         XXXXXXX, XXXXXXX,
         _______,    KC_SLSH, KC_ASTR,      KC_MINS,      KC_PLUS,      KC_EQL,         /**/ KC_RABK,      KC_4,         KC_5,         KC_6,         KC_SPC,  XXXXXXX,
         TO_TEXT,    KC_PERC, KC_DLR,       KC_CIRC,      KC_UNDS,      KC_BSLS,        /**/ XXXXXXX,      KC_1,         KC_2,         KC_3,         KC_DOT,  XXXXXXX,
-                                           DDDDDDD,      VVVVVVV,      DDDDDDD,        /**/ KC_0,         _______,      _______
+                                           DDDDDDD,      VVVVVVV,      DDDDDDD,        /**/ RSFT_T(KC_0), _______,      _______
     ),
     [_RIGHT] = LAYOUT_split_3x6_3(
         XXXXXXX,    KC_F1,   KC_F2,        KC_LBRC,      KC_RBRC,      _______,        /**/ KC_HOME,      KC_PGDN,      KC_PGUP,      KC_END,       KC_INS,  XXXXXXX,
